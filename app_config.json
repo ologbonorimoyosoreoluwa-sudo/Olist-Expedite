@@ -1,0 +1,25 @@
+{
+  "card": {
+    "Purpose": "Rank orders at purchase by their risk of arriving after the promised date, and flag the few where expediting is expected to pay under the chosen cost scenario. A decision aid for a pilot, not an automatic decision.",
+    "Data": "Logistic regression fitted on 60,201 Olist orders bought Jan 2017 to Mar 2018, then calibrated on 11,121 validation orders (Apr to May 2018). Kaggle, CC BY-NC-SA 4.0. Only facts known at purchase; no review, carrier or delivery dates.",
+    "Measure": "Test, Jun to Aug 2018: ROC AUC 0.658; the top 10% of risks hold 18% of late orders. After calibration the average risk is 3.1% vs 3.6% actually late, but it still under-predicts in peaks (Nov 2017: 3.9% vs 12.4%).",
+    "Limits": "Do not use to promise a customer a delivery date, to judge or penalise a seller, or on its own during Black Friday or Christmas. 'No action' does not mean the order is safe. Retrain and recalibrate monthly; the costs are assumptions until the pilot measures them.",
+    "Owner": "Mo (MI6261 project). Costs to be confirmed by Logistics and Customer Care before any live use."
+  },
+  "defaults": {
+    "price": 118.7,
+    "freight": 22.76,
+    "n_items": 1,
+    "n_sellers": 1,
+    "weight_g": 400.0,
+    "volume_cm3": 4693.0,
+    "promised_days": 19.0,
+    "distance_km": 851.495068572179,
+    "purchase_hour": 20,
+    "purchase_dow": 1,
+    "seller_past_late_rate": 0.054,
+    "customer_state": "BA",
+    "seller_state": "SP",
+    "category": "perfumery"
+  }
+}
